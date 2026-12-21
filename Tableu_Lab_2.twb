@@ -1,0 +1,1490 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1120.1648                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='0d01d2117819b8a90f8e8577e07c63c2e272abf59102c7c4d185601bcd1d610a' _.fcp.WorkbookFingerprinting.true...creator-author-id='0d01d2117819b8a90f8e8577e07c63c2e272abf59102c7c4d185601bcd1d610a' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='0d01d2117819b8a90f8e8577e07c63c2e272abf59102c7c4d185601bcd1d610a' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='0d01d2117819b8a90f8e8577e07c63c2e272abf59102c7c4d185601bcd1d610a' original-version='18.1' source-build='2026.3.2 (20263.26.1120.1648)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource hasconnection='false' inline='true' name='Parameters' version='18.1'>
+      <aliases enabled='yes' />
+      <column caption='Price Limit' datatype='integer' name='[Parameter 1286437200289798]' param-domain-type='range' role='measure' type='quantitative' value='0'>
+        <calculation class='tableau' formula='0' />
+        <range granularity='50' max='1000' min='0' />
+      </column>
+    </datasource>
+    <datasource caption='AirBnB_NYC+ (airbnb)' inline='true' name='federated.1sel23m0nvl5031d94idf1kd9s0f' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='airbnb' name='excel-direct.1ipohvp1pjmszm1djyekx1o86kh6'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/Asus/Downloads/airbnb.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.1ipohvp1pjmszm1djyekx1o86kh6' name='AirBnB_NYC' table='[AirBnB_NYC$]' type='table'>
+          <columns gridOrigin='A1:M10001:no:A1:M10001:0' header='yes' outcome='2'>
+            <column datatype='integer' name='Host Id' ordinal='0' />
+            <column datatype='date' name='Host Since' ordinal='1' />
+            <column datatype='string' name='Name' ordinal='2' />
+            <column datatype='string' name='Neighbourhood' ordinal='3' />
+            <column datatype='string' name='Property Type' ordinal='4' />
+            <column datatype='integer' name='Review Scores Rating (bin)' ordinal='5' />
+            <column datatype='string' name='Room Type' ordinal='6' />
+            <column datatype='integer' name='Zipcode' ordinal='7' />
+            <column datatype='integer' name='Beds' ordinal='8' />
+            <column datatype='integer' name='Number of Records' ordinal='9' />
+            <column datatype='integer' name='Number Of Reviews' ordinal='10' />
+            <column datatype='integer' name='Price' ordinal='11' />
+            <column datatype='integer' name='Review Scores Rating' ordinal='12' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:M10001:no:A1:M10001:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Host Id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Host Id]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Host Id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Host Since</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Host Since]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Host Since</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Name]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Name</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Neighbourhood</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Neighbourhood]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Neighbourhood</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Property Type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Property Type]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Property Type</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Review Scores Rating (bin)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Review Scores Rating (bin)]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Review Scores Rating (bin)</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Room Type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Room Type]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Room Type</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RUS_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Zipcode</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Zipcode]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Zipcode</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Beds</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Beds]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Beds</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Number of Records</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Number of Records]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Number of Records</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Number Of Reviews</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Number Of Reviews]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Number Of Reviews</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Price</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Price]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Price</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Review Scores Rating</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Review Scores Rating]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Review Scores Rating</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='View Performance Score' datatype='integer' name='[Calculation_1286437197131777]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='[Number Of Reviews]*[Review Scores Rating]' />
+      </column>
+      <column caption='Review Category' datatype='string' name='[Calculation_1286437198626819]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Number Of Reviews] &gt;= 100 THEN &quot;Highly Reviewed&quot;&#13;&#10;ELSE &quot;Less Reviwed&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Host Status ' datatype='string' name='[Calculation_1286437199167492]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Host Since]&lt;= TODAY() THEN &quot;Active Host&quot;&#13;&#10;ELSE &quot;New HOst&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Price Category' datatype='string' name='[Calculation_1286437199687685]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF  [Price] &gt;= 300 THEN &quot;Luxury&quot;&#13;&#10;ELSEIF [Price]&gt;= 150 THEN &quot;Standard&quot;&#13;&#10;ELSE &quot;Budget&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Price Filter Category' datatype='string' name='[Calculation_1286437200830471]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF  [Price] &gt; [Parameters].[Parameter 1286437200289798]&#13;&#10;THEN &quot;Above Limit&quot;&#13;&#10;ELSE &quot;Below Limit&quot;&#13;&#10;END' />
+      </column>
+      <column caption='Host_Since' datatype='date' name='[Calculation_1302105601441793]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='IFNULL([Host Since],DATE(&quot;01-01-2010&quot;))' />
+      </column>
+      <column caption='isnull' datatype='boolean' name='[Calculation_1302105601937410]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='ISNULL([Host Since])' />
+      </column>
+      <column caption='Calculation1' datatype='boolean' name='[Calculation_1302105602297859]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='ISNULL([Calculation_1302105601441793])' />
+      </column>
+      <column caption='ISNULL 2' datatype='boolean' name='[Calculation_1302105602592772]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='ISNULL([Neighbourhood])' />
+      </column>
+      <column caption='IFNULL' datatype='string' name='[Calculation_1302105603059717]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL(&quot;Negative&quot;,&quot;Unknown&quot;)' />
+      </column>
+      <column caption='isnull22' datatype='boolean' name='[Calculation_1302105603567622]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='ISNULL([Calculation_1302105602592772])' />
+      </column>
+      <column caption='3 IFNULL ' datatype='string' name='[Calculation_1302105604300807]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL(STR([Review Scores Rating (bin)]), &quot;Not Rated&quot;)' />
+      </column>
+      <column caption='Updated_Beds' datatype='integer' name='[Calculation_1302105605107720]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IFNULL([Beds], 0)' />
+      </column>
+      <column datatype='integer' name='[Host Id]' role='dimension' type='ordinal' />
+      <column datatype='string' name='[Property Type]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Room Type (group)]' role='dimension' type='nominal'>
+        <calculation class='categorical-bin' column='[Room Type]' new-bin='true'>
+          <bin default-name='false' value='&quot;Budget Stay&quot;'>
+            <value>&quot;Private room&quot;</value>
+          </bin>
+          <bin default-name='false' value='&quot;Premium stay &quot;'>
+            <value>&quot;Entire home/apt&quot;</value>
+          </bin>
+          <bin default-name='false' value='&quot;Share Accomendation&quot;'>
+            <value>&quot;Shared room&quot;</value>
+          </bin>
+        </calculation>
+      </column>
+      <column datatype='string' name='[Room Type]' role='dimension' type='nominal' />
+      <column aggregation='Sum' datatype='integer' default-format='*00000' name='[Zipcode]' role='dimension' semantic-role='[ZipCode].[Name]' type='ordinal' />
+      <column caption='AirBnB_NYC' datatype='table' name='[__tableau_internal_object_id__].[AirBnB!NYC_6B129E792079401C900302AE88521DDD]' role='measure' type='quantitative' />
+      <group caption='Residential Properties' name='[Residential Properties]' name-style='unqualified' user:ui-builder='filter-group'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[Property Type]' member='&quot;Condominium&quot;' />
+          <groupfilter function='member' level='[Property Type]' member='&quot;House&quot;' />
+        </groupfilter>
+      </group>
+      <drill-paths>
+        <drill-path name='Location Structure'>
+          <field>[Zipcode]</field>
+          <field>[Neighbourhood]</field>
+        </drill-path>
+      </drill-paths>
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Asus/AppData/Local/Temp/TableauTemp/#TableauTemp_0hui4tm1jhvf1v159g0j30xq6rgh.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/15/2026 03:56:45 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Host Id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Host Id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Host Id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>15265</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Host Since</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Host Since]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Host Since</remote-alias>
+              <ordinal>1</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>3496</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Name</remote-alias>
+              <ordinal>2</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>24674</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Neighbourhood</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Neighbourhood]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Neighbourhood</remote-alias>
+              <ordinal>3</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Property Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Property Type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Property Type</remote-alias>
+              <ordinal>4</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>19</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Review Scores Rating (bin)</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Review Scores Rating (bin)]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Review Scores Rating (bin)</remote-alias>
+              <ordinal>5</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>17</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Room Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Room Type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Room Type</remote-alias>
+              <ordinal>6</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RUS_S2' />
+              <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Zipcode</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Zipcode]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Zipcode</remote-alias>
+              <ordinal>7</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>257</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Beds</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Beds]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Beds</remote-alias>
+              <ordinal>8</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>18</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Number of Records</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Number of Records]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Number of Records</remote-alias>
+              <ordinal>9</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Number Of Reviews</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Number Of Reviews]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Number Of Reviews</remote-alias>
+              <ordinal>10</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>194</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Price</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Price]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Price</remote-alias>
+              <ordinal>11</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>507</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Review Scores Rating</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Review Scores Rating]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Review Scores Rating</remote-alias>
+              <ordinal>12</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>56</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_6B129E792079401C900302AE88521DDD]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <datasource-dependencies datasource='Parameters'>
+        <column caption='Price Limit' datatype='integer' name='[Parameter 1286437200289798]' param-domain-type='range' role='measure' type='quantitative' value='0'>
+          <calculation class='tableau' formula='0' />
+          <range granularity='50' max='1000' min='0' />
+        </column>
+      </datasource-dependencies>
+      <object-graph>
+        <objects>
+          <object caption='AirBnB_NYC' id='AirBnB!NYC_6B129E792079401C900302AE88521DDD'>
+            <properties context=''>
+              <relation connection='excel-direct.1ipohvp1pjmszm1djyekx1o86kh6' name='AirBnB_NYC' table='[AirBnB_NYC$]' type='table'>
+                <columns gridOrigin='A1:M10001:no:A1:M10001:0' header='yes' outcome='2'>
+                  <column datatype='integer' name='Host Id' ordinal='0' />
+                  <column datatype='date' name='Host Since' ordinal='1' />
+                  <column datatype='string' name='Name' ordinal='2' />
+                  <column datatype='string' name='Neighbourhood' ordinal='3' />
+                  <column datatype='string' name='Property Type' ordinal='4' />
+                  <column datatype='integer' name='Review Scores Rating (bin)' ordinal='5' />
+                  <column datatype='string' name='Room Type' ordinal='6' />
+                  <column datatype='integer' name='Zipcode' ordinal='7' />
+                  <column datatype='integer' name='Beds' ordinal='8' />
+                  <column datatype='integer' name='Number of Records' ordinal='9' />
+                  <column datatype='integer' name='Number Of Reviews' ordinal='10' />
+                  <column datatype='integer' name='Price' ordinal='11' />
+                  <column datatype='integer' name='Review Scores Rating' ordinal='12' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='AirBnB_NYC+ (airbnb)' name='federated.1sel23m0nvl5031d94idf1kd9s0f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1sel23m0nvl5031d94idf1kd9s0f'>
+            <column caption='Host_Since' datatype='date' name='[Calculation_1302105601441793]' role='dimension' type='ordinal'>
+              <calculation class='tableau' formula='IFNULL([Host Since],DATE(&quot;01-01-2010&quot;))' />
+            </column>
+            <column caption='Calculation1' datatype='boolean' name='[Calculation_1302105602297859]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='ISNULL([Calculation_1302105601441793])' />
+            </column>
+            <column datatype='date' name='[Host Since]' role='dimension' type='ordinal' />
+            <column-instance column='[Calculation_1302105602297859]' derivation='None' name='[none:Calculation_1302105602297859:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Calculation_1302105601441793]' derivation='Year' name='[yr:Calculation_1302105601441793:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Host Since]' derivation='Year' name='[yr:Host Since:ok]' pivot='key' type='ordinal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='height' value='83' />
+            <format attr='width' field='[federated.1sel23m0nvl5031d94idf1kd9s0f].[yr:Host Since:ok]' value='73' />
+            <format attr='width' value='183' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1sel23m0nvl5031d94idf1kd9s0f].[yr:Calculation_1302105601441793:ok]' />
+              <text column='[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Calculation_1302105602297859:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols>[federated.1sel23m0nvl5031d94idf1kd9s0f].[yr:Host Since:ok]</cols>
+      </table>
+      <simple-id uuid='{FB34BEFE-E340-4417-9C59-F1D3AE71F3D1}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='AirBnB_NYC+ (airbnb)' name='federated.1sel23m0nvl5031d94idf1kd9s0f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1sel23m0nvl5031d94idf1kd9s0f'>
+            <column caption='ISNULL 2' datatype='boolean' name='[Calculation_1302105602592772]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='ISNULL([Neighbourhood])' />
+            </column>
+            <column caption='isnull22' datatype='boolean' name='[Calculation_1302105603567622]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='ISNULL([Calculation_1302105602592772])' />
+            </column>
+            <column datatype='string' name='[Neighbourhood]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1302105603567622]' derivation='None' name='[none:Calculation_1302105603567622:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Neighbourhood]' derivation='None' name='[none:Neighbourhood:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='100' />
+            <format attr='height' field='[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Neighbourhood:nk]' value='32' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Calculation_1302105603567622:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Neighbourhood:nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{34A110A6-BAC2-46ED-80A2-91FCA6046445}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='AirBnB_NYC+ (airbnb)' name='federated.1sel23m0nvl5031d94idf1kd9s0f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1sel23m0nvl5031d94idf1kd9s0f'>
+            <column caption='3 IFNULL ' datatype='string' name='[Calculation_1302105604300807]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IFNULL(STR([Review Scores Rating (bin)]), &quot;Not Rated&quot;)' />
+            </column>
+            <column datatype='integer' name='[Review Scores Rating (bin)]' role='measure' type='quantitative' />
+            <column-instance column='[Calculation_1302105604300807]' derivation='None' name='[none:Calculation_1302105604300807:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Calculation_1302105604300807:nk]</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{1F560C73-4C49-4C9B-87CE-FE35ED061073}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='AirBnB_NYC+ (airbnb)' name='federated.1sel23m0nvl5031d94idf1kd9s0f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1sel23m0nvl5031d94idf1kd9s0f'>
+            <column datatype='integer' name='[Beds]' role='measure' type='quantitative' />
+            <column caption='Updated_Beds' datatype='integer' name='[Calculation_1302105605107720]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IFNULL([Beds], 0)' />
+            </column>
+            <column-instance column='[Calculation_1302105605107720]' derivation='None' name='[none:Calculation_1302105605107720:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='59' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Calculation_1302105605107720:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{EA276A0D-828E-4D25-98D0-8F744D48BDD4}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='AirBnB_NYC+ (airbnb)' name='federated.1sel23m0nvl5031d94idf1kd9s0f' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1sel23m0nvl5031d94idf1kd9s0f'>
+            <column datatype='string' name='[Neighbourhood]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Price]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Room Type]' role='dimension' type='nominal' />
+            <column-instance column='[Neighbourhood]' derivation='None' name='[none:Neighbourhood:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Room Type]' derivation='None' name='[none:Room Type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Price]' derivation='Sum' name='[sum:Price:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Room Type:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Room Type:nk]' member='&quot;Entire home/apt&quot;' />
+              <groupfilter function='member' level='[none:Room Type:nk]' member='&quot;Private room&quot;' />
+              <groupfilter function='member' level='[none:Room Type:nk]' member='&quot;Shared room&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Room Type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#000000' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Neighbourhood:nk]</rows>
+        <cols>[federated.1sel23m0nvl5031d94idf1kd9s0f].[sum:Price:qk]</cols>
+      </table>
+      <simple-id uuid='{AD8C4CE0-9D0E-4093-AA63-57F6023D1485}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='slider' param='[Parameters].[Parameter 1286437200289798]' type='parameter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Calculation_1302105601937410:nk]</field>
+            <field>[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Calculation_1302105602297859:nk]</field>
+            <field>[federated.1sel23m0nvl5031d94idf1kd9s0f].[yr:Calculation_1302105599705088:ok]</field>
+            <field>[federated.1sel23m0nvl5031d94idf1kd9s0f].[yr:Calculation_1302105601441793:ok]</field>
+            <field>[federated.1sel23m0nvl5031d94idf1kd9s0f].[yr:Host Since:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{B5EC9940-234D-46B6-80E8-67AF84814984}' />
+    </window>
+    <window class='worksheet' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Calculation_1302105602592772:nk]</field>
+            <field>[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Calculation_1302105603567622:nk]</field>
+            <field>[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Neighbourhood:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{BE96DBEB-2476-46B2-AA1B-539C5477904E}' />
+    </window>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Calculation_1302105604300807:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{259082E0-AF2E-418D-A1D3-6CA1CE47063C}' />
+    </window>
+    <window class='worksheet' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{2F0D7429-5BD4-48F5-B177-CC94183E6A30}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Room Type:nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Neighbourhood:nk]</field>
+            <field>[federated.1sel23m0nvl5031d94idf1kd9s0f].[none:Room Type:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{4C1820E2-D28A-493F-A399-6EDE54EA4BB3}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='127' name='Sheet 1' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='184' name='Sheet 2' width='192'>
+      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
+      gg==
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 3' width='144'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 4' width='63'>
+      iVBORw0KGgoAAAANSUhEUgAAAD8AAADACAYAAACzm7sTAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAALSUlEQVR4nO2de1TUVQLHv62TB1FHINJc8mBoVpTumuQbUsCxFYNMNwyTWqwjPjoKLFvG
+      Nvhcd9HNU+L6KPYMHlmzSNMWQ0E2KOkEk64oKuzwWiUdhUEmmGD4sXf/QBTmAb/fzP393D33
+      fs7hHL3zu48vc+/ld7/3dR8hhIBRfnavC3Av4eJZhYtnFS6eVbh4VuHiWYWLZxUunlW4eBpY
+      K49BG6dBcFAwNHFaHKu0upjQFeTtWOlCRAGms4fwh5WLERkZicjIOGgPnYVJ6CMKocH1bBKv
+      iScHKtoJIYS0Vxwg8Zp4kn1dQhrtRlKqSyJRcxaTN5bOllyEf34QRaLW7CFF/2om7YSQjtYf
+      SGl6LInYeJq0OIlDRbw+TUMSc5p7hTXnJBJNml50GrUfJ5EkXSkxthNSq4uRXIbaqirSYRda
+      SLRTN5LTTuJQqPbVOKd/CmHPqnuFqp8Nw1P6c6gWmYp/9HZsfzUIwwe6Vgr/gACobAPNzbjl
+      6wMvJ3EoiL+KOksARg+2CR48GgGWOlx1PwPXsFYiM2En/vP6IgQ6eYROh6ceAlvtwGAMUTt4
+      VgHMZZl488VEVCzMxI6oEU6fs6spLiF0otMusBOdffW0smBG2d4ErMkfjXc//ByhI/uWR0H8
+      YAy5WYVaAQjomZpQi6qbQ/AL9zMQiRlFqTFIUyXis4Oh8BGhjEK1fxwTgvQoOdP7axbOlEAf
+      NAGPu5+BKMzHN2CLkIi/vStOOEBF/GCERYfjm11ZqO7WL1Qja9c3CI8Oc9AXyEEj8r6oROSS
+      UEjpZu4jhMZ0lYDqrOVYdnAAZkwbjhvfnkbnyxnYu8TBnx+H1CN7zQrsr+n6X+ePNzFg6IMA
+      gNkpx5Awpb/4xdg07S18/aA3POw+m42UYwlwlAQl8V0IlibcsnRigKcXvD3p9KVyQlX8/xt8
+      VMcqXDyrcPGswsWzCpXXMOuNCzhxWIcjxyvRAACeD2P2kgQse/5RSe/adxAuIjLpIna/vwh+
+      oiNV4PMt2Si3DX5yEVJeeMxhDAri63AkTYdbUfH4c+xoeHuqYDUbcGLzKrz27x34ZFWgxEwE
+      XNy7HoMaIiDJDmitwtdl3li66yU83DN8YB+/fslOoVhackhijI7USozWUZVBYuOzSYzUuOXp
+      ZL62UFJesrV5oa4GNeohGCIpUjX2byhF5PqFkvNrra2Gp//D/T/YA/riBQuu6TORsOkyliRH
+      4QHxEVGdtQWnNW9joXPbzSnG61cxyscTDQ0NaGhogFnEnAm1cWd99hqs2H8JTT+YoNak4IO9
+      OzFGSm9XdwhbikKhzfB3Kf8BflPhrc/A3nIATVUo/r4G9096DRu1r2KCs3JIaiT90kFaTVfI
+      +WPvkTcWvkLe+665/yiEEEJqyYG4OKKrujvtILnN29FOKjJiyczkXKczNvKN580FSPl1Iebm
+      bEBIP/Wr8eibmP9RB56bOupOVTx1qgJTwh5DwKx4vDFDfOPpTRFSg04hTL8BIQ4+lc9uUY/B
+      ON8M1NQDIf3U5GFzNuKLGb3N77KyTxC9/CX4ew5zvQyCAOF+lVOR7nd49cU4/PUV2PYv1soT
+      OPlTCKaJaMIqT2/4+vr2+lGpBsPb11ekHVaMDzflocbS883Aisr9mTj34jxMdpaviJT7xssL
+      JO8dzNUaMfSRCZgyxgP150tgaJuKtbu1GOd2BmIIwnNTd2FrzDYYPMZi8ljAUHIJLYGr8cH2
+      SU5FUmzzVpgbzF01YKAavmoXZxzdLYW568+cGBOVG5iswsWzChfPKlw8qzAtnt7ARriGgp2b
+      sO/L8zD8NAg/f3QqXv3tW1gYKGJ5QuNpfLjnK9yw++BJLEp5AY7tR1usuJK3C1sz/oGrFnSZ
+      qMvWYdWcUXD6runWkPkO18nnq6PIat0Z0nh7SN5uPE+KyxvERe9oJaabN8nNnj/n95FXFuwh
+      FSJLUHsglkSs1pFS4+1VoMZSolsdQWIPOHcFqIhvyU0mmq3fOVgB6TrfbdWQ5FxnNoQt5SR9
+      fiLJsX28JYckzk8n5U5iUWjzrSg8eQmRkZOpmgP7SiLxWpjYFT3D4OXTjB9bbIJbfkSzjxec
+      OQIUxF9G+dmnMT7QCrNBj/z8fOTn623G1lIRMOz1pQgU/dv0Q3RqME6u3YQ8gxlWWGE25GHT
+      2pMITo12OvFBYVRXhNSgFBSNGIEnJoZj1qyxgCEXR7LOY9yWT7EhxIU5G/NxfO85D5MkVSUB
+      N06nYcXbX6HD2wNtTfdj1h9343czhjuvkS43yjsUEu2kd8gp2wbfnEMSZyYT0c32Dh2kPH2B
+      5DhVujgSl363wyUdjeRMehyJ0zlajd0FhWrvi+Ej29DWbhOs1iAipB7XGyQm13oKumPOjCcn
+      NB7FtuynkbRq4t0FiCofTFyVhKezt+Foo+NoFMSPwzMzLuCrb1ptwpvRZFJBJbEXrDywF6a4
+      30iL1NYGi+cgB2vwPDDI04K2NsfRKIhXYfLLsTDuTEOR+W6oUH0Uh82hmCl+mhVoLUJW7njE
+      zpc4ZeM3E6GqQ8gsMPWY3BRgKsjEIZXzMlCzscwlO7D894XwnvwM/Nouo9AwCmt3b8S8flY+
+      96QucwkS2lJxeLl021MwFWPnmvX48qexmDzRB6azJTAM+hXWv/8mpjtZjEvXwxMsaLplQScG
+      Qu2rdv5aKSPdBqYYE5UbmKzCxbMKF88qXDyrcPHuY0bZIS3iImZjWrAGi1fuQME1F82MPraQ
+      U9um3o3U0bazsfTitCLS5R12kMYz6SQ2QksKxa5HIqT/LeQ0tqnb4L74llySvMDeJKzVxZAF
+      e8R6r/1vIaexTd0W96t9w3XUjx9vt1PZP3wehhaXol5kMn1vIaezTd0W98WrVFAZalBnG+43
+      CqPLK1HldgaAXNvU3Rfv9zyiH/oI2l13z6cQLNdwIf9bGNxOvAcybFOnYLWrMe9Pn8BjWwqW
+      zrkEY5sHRvg/gfAlE+ELi/vJdyPDNnU68wyqkQhd91eErusR1vgZVjzpiTFUMpBnm7psLznG
+      /C9hnP6MhJ0SfSHPNnUq4q0WS69dEcK1L5CW7Ye1L9NagijPNnUqNta5nS8gOdcHE6aPgXfT
+      ZRQaHsDy97ZjYYDYViVmC7m729TtoebhdW8fh8zmJc1t6tzAZBUunlW4eFbh4lmFi6fGbfNx
+      XXYf/o2YZxSCzpDWegP6g2nYnFWP4Q8Z0erjYJAt5hmFofLN1x1Jw8dYjH1/P4iUsJEuP6M0
+      VL55/+jt2H7733ZenoRnlIZ3eKzCxbMKF88qFGwse/PRBB88OHQAgG4DUswz7pXCFbiHxypc
+      PKtw8azCxbMKF88qChqYLlyyIzcur+Dric3qyRid/bZtVy7ZkRsq4m1XTzoS78olO3KjnIEZ
+      EGAf2M8lO3Jz7zo8EZfsyM09ES/2kh25UfjiCWmX7MiNgrlLv2RHbhQrQvclO59ukHbXjJwo
+      1OZdu2RHbhQyMF27ZEduuIHJKlw8q3DxrMLFswoXzyrKrsAUrqFgx0os1gQjKFiDyDgtPrto
+      e6aWcii3AhNGHE1YgfygVPzleNfpZdYbF/B9Qxug0B2mdtAwAsUYmHKck+kuChmYt8/JXEb3
+      nEx3UagsXedkTgm0wmwoQ0ntLQBeGDP9l3jkHl7hqlBv34oWcwFSI2Lwtk4PEwCT4WO8MzcC
+      qT0P0VMYBX/tIXj36BaEducYHo6XYo4jKWIzTuSmYe496PMU+uYpn5NJCYXE0z0nkxYKiad4
+      TiZFFDIwuz6jcU4mTZQ3MP8Hzsnshru3rMLFswoXzypcPKtw8azCxbMKF88qXDyrcPGswsWz
+      ChfPKlw8q3DxrMLFswoXzypcPKtw8azCxbMK0+L/C2IMJPfSyPMaAAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='187' name='Sheet 5' width='192'>
+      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
+      gg==
+    </thumbnail>
+  </thumbnails>
+</workbook>
