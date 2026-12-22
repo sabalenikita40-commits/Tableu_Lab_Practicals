@@ -414,7 +414,9 @@ Starting from data connection and preparation, the project progressed towards da
 By completing these practicals, I strengthened my understanding of Tableau and developed practical skills in transforming raw datasets into meaningful business insights.
 
 **This project represents my hands-on learning and practical implementation of Tableau concepts for Data Analytics and Business Intelligence.**
-LAB 04 – Design Executive Airbnb Dashboard with KPIs and Interactivity
+
+
+📁LAB 04 – Design Executive Airbnb Dashboard with KPIs and Interactivity
 
 Subtitle: Airbnb Market Insights | Tableau Dashboard & Story Development
 
