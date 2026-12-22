@@ -414,3 +414,90 @@ Starting from data connection and preparation, the project progressed towards da
 By completing these practicals, I strengthened my understanding of Tableau and developed practical skills in transforming raw datasets into meaningful business insights.
 
 **This project represents my hands-on learning and practical implementation of Tableau concepts for Data Analytics and Business Intelligence.**
+LAB 04 – Design Executive Airbnb Dashboard with KPIs and Interactivity
+
+Subtitle: Airbnb Market Insights | Tableau Dashboard & Story Development
+
+# Airbnb Market Insights Dashboard | Tableau Project
+
+## Project Overview
+The Airbnb Market Insights Dashboard is an interactive Tableau project designed to analyze Airbnb market performance across major Indian cities. It provides insights into pricing trends, occupancy rates, customer preferences, and monthly booking patterns.
+
+The dashboard helps stakeholders understand market performance and make data-driven business decisions.
+
+## Objectives
+- Analyze average Airbnb prices across different cities.
+- Understand monthly booking trends.
+- Identify room type distribution and customer preferences.
+- Compare occupancy rates across cities and room types.
+- Track key business performance indicators using KPI cards.
+- Build an interactive dashboard using filters and parameters.
+
+## Tools & Technologies
+- Tableau Public
+- Microsoft Excel
+- Data Visualization
+- Dashboard Design
+- Data Analysis
+
+## Key Visualizations
+
+**1. Average Price by City**
+- Compares average Airbnb prices across cities.
+- Identifies high and low-priced markets.
+
+**2. Monthly Booking Trends**
+- Displays monthly booking patterns.
+- Helps identify seasonal booking trends.
+
+**3. Room Type Distribution**
+- Shows the distribution of Entire Home and Private Room listings.
+- Highlights accommodation preferences.
+
+**4. Occupancy Rate by City and Room Type**
+- Compares occupancy performance across cities.
+- Identifies room types with higher occupancy rates.
+
+## KPI Cards
+The dashboard includes the following key performance indicators:
+- Total Listings
+- Average Occupancy Rate
+- Average Price Per Night
+- Average Review Rating
+
+## Dashboard Features
+- Interactive City Filters
+- Room Type Analysis
+- Dashboard Action Filters
+- Parameter-Based Interactivity
+- KPI Cards
+- Multiple Visualizations
+- Interactive Tableau Story
+
+## Key Business Insights
+- Compare Airbnb pricing across major cities.
+- Understand room type distribution.
+- Analyze occupancy performance across locations.
+- Identify monthly booking patterns.
+- Support better pricing and business strategies.
+
+## Project Structure
+```text
+Airbnb-Market-Insights/
+│
+├── Dataset/
+│   └── Airbnb Dataset
+│
+├── Tableau Workbook/
+│   └── Airbnb Market Insights Dashboard.twb
+│
+└── README.md
+```
+
+## Conclusion
+This project demonstrates the use of Tableau for exploratory data visualization, KPI development, interactive dashboard creation, and business performance analysis. It provides meaningful insights into Airbnb market trends and supports data-driven decision-making.
+
+## Author
+**Nikita Sabale**
+
+GitHub: sabalenikita40-commits
